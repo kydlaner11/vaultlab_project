@@ -1,0 +1,309 @@
+{
+  "meta": {
+    "title": "Jasa Buat Website Profesional & SEO Friendly | Vaultlab",
+    "description": "Jasa pembuatan website untuk bisnis dan UMKM: company profile, toko online, landing page, dan website custom.",
+    "portfolioTitle": "Portofolio",
+    "portfolioDescription": "Studi kasus website yang Vaultlab bangun untuk klien, beserta konsep desain kami.",
+    "pricingTitle": "Harga Paket",
+    "pricingDescription": "Paket pembuatan website Vaultlab dengan harga transparan.",
+    "blogTitle": "Blog",
+    "blogDescription": "Tips dan panduan seputar website dan SEO dari Vaultlab."
+  },
+  "nav": {
+    "home": "Beranda",
+    "services": "Layanan",
+    "portfolio": "Portofolio",
+    "pricing": "Harga",
+    "blog": "Blog",
+    "cta": "Konsultasi Gratis",
+    "open": "Buka menu",
+    "close": "Tutup menu",
+    "main": "Navigasi utama",
+    "language": "Pilih bahasa",
+    "skip": "Langsung ke konten"
+  },
+  "wa": {
+    "general": "Halo, saya ingin konsultasi gratis untuk pembuatan website.",
+    "service": "Halo, saya tertarik dengan {name}.",
+    "project": "Halo, saya tertarik membuat website seperti proyek {name}.",
+    "plan": "Halo, saya tertarik dengan paket {name} ({price}).",
+    "promo": "Halo Vaultlab, saya mau klaim promo.\nNama:\nNama bisnis:\nKebutuhan website:",
+    "float": "Chat WhatsApp"
+  },
+  "promo": {
+    "headline": "Diskon jasa pembuatan website",
+    "cta": "Klaim sekarang",
+    "ends": "Berakhir dalam {days} hari"
+  },
+  "hero": {
+    "titleStart": "Bawa Bisnis Anda",
+    "titleAccent": "Level Up",
+    "titleEnd": "dengan Website Profesional",
+    "description": "Company profile, toko online, landing page, hingga website custom, dirancang sesuai cara bisnis Anda bekerja. Konsultasi awal gratis.",
+    "primary": "Konsultasi Gratis",
+    "secondary": "Lihat Portofolio",
+    "points": [
+      "Harga tertulis jelas",
+      "Konsultasi & revisi termasuk",
+      "Didampingi setelah rilis"
+    ],
+    "realWork": "Karya nyata untuk klien",
+    "visit": "Buka situsnya",
+    "tech": "Teknologi yang kami gunakan"
+  },
+  "work": {
+    "eyebrow": "Portofolio",
+    "title": "Website klien yang bisa Anda buka sendiri",
+    "description": "Bukan sekadar gambar. Buka situsnya, coba fiturnya, lalu nilai sendiri hasil kerja kami.",
+    "all": "Lihat Semua Portofolio",
+    "read": "Baca studi kasus",
+    "visit": "Kunjungi situs",
+    "conceptsTitle": "Konsep desain",
+    "conceptsDescription": "Eksplorasi desain kami untuk berbagai industri. Ini contoh arah visual, bukan proyek klien.",
+    "conceptBadge": "Konsep",
+    "conceptNotice": "Ini konsep desain buatan Vaultlab, bukan proyek klien. Konten di dalamnya hanya contoh.",
+    "pageTitle": "Karya yang kami bangun.",
+    "screenshot": "Tampilan website {name}",
+    "back": "Semua karya",
+    "client": "Klien",
+    "category": "Kategori",
+    "services": "Lingkup",
+    "challenge": "Kebutuhan",
+    "solution": "Solusi",
+    "delivered": "Yang kami kerjakan",
+    "preview": "Pratinjau halaman",
+    "ctaTitle": "Ingin website seperti ini untuk bisnis Anda?",
+    "ctaDescription": "Ceritakan kebutuhan Anda lewat WhatsApp, gratis tanpa komitmen."
+  },
+  "services": {
+    "eyebrow": "Layanan",
+    "title": "Semua yang dibutuhkan bisnis Anda untuk tampil dan tumbuh di internet",
+    "description": "Website adalah layanan utama kami. Aplikasi custom, SEO, dan Google Ads melengkapinya saat bisnis Anda siap.",
+    "choose": "Pilih layanan",
+    "includes": "Mencakup",
+    "cta": "Konsultasi layanan ini",
+    "items": [
+      {
+        "id": "website",
+        "title": "Jasa Pembuatan Website",
+        "summary": "Company profile, toko online, landing page, dan website custom.",
+        "headline": "Website yang menjelaskan nilai bisnis Anda dengan jelas dan memudahkan calon pelanggan menghubungi Anda.",
+        "scopes": [
+          {
+            "title": "Company Profile",
+            "description": "Profil, layanan, dan portofolio dalam tampilan yang rapi dan meyakinkan."
+          },
+          {
+            "title": "Toko Online",
+            "description": "Etalase produk yang mudah dikelola, dengan pemesanan lewat WhatsApp atau checkout."
+          },
+          {
+            "title": "Website Custom",
+            "description": "Fitur khusus yang tidak bisa dipenuhi template."
+          },
+          {
+            "title": "Landing Page",
+            "description": "Satu halaman untuk satu tujuan, dengan tombol WhatsApp dan formulir."
+          }
+        ]
+      },
+      {
+        "id": "app",
+        "title": "Aplikasi Custom",
+        "summary": "Sistem internal, ERP, CRM, dan aplikasi mobile.",
+        "headline": "Aplikasi yang mengikuti cara kerja tim Anda, supaya pekerjaan harian lebih rapi dan cepat.",
+        "scopes": [
+          {
+            "title": "Sistem Internal",
+            "description": "Dashboard dan alur kerja pengganti catatan manual."
+          },
+          {
+            "title": "ERP & Inventori",
+            "description": "Pantau stok, pesanan, dan operasional dalam satu sistem."
+          },
+          {
+            "title": "CRM",
+            "description": "Data pelanggan dan riwayat komunikasi agar tindak lanjut tidak terlewat."
+          },
+          {
+            "title": "Aplikasi Mobile",
+            "description": "Aplikasi ponsel untuk tim lapangan atau pelanggan."
+          }
+        ]
+      },
+      {
+        "id": "seo",
+        "title": "SEO",
+        "summary": "Mudah ditemukan calon pelanggan di Google.",
+        "headline": "Bantu bisnis Anda muncul saat calon pelanggan mencari produk atau jasa Anda.",
+        "scopes": [
+          {
+            "title": "Riset Kata Kunci",
+            "description": "Menemukan kata yang benar-benar dicari calon pelanggan."
+          },
+          {
+            "title": "SEO Teknis",
+            "description": "Kecepatan dan struktur agar website mudah dibaca Google."
+          },
+          {
+            "title": "Konten & Artikel",
+            "description": "Halaman yang menjawab pertanyaan calon pelanggan."
+          },
+          {
+            "title": "Laporan Peringkat",
+            "description": "Perkembangan posisi dan kunjungan dalam bahasa sederhana."
+          }
+        ]
+      },
+      {
+        "id": "ads",
+        "title": "Google Ads",
+        "summary": "Iklan pencarian yang hasilnya bisa diukur.",
+        "headline": "Pasang iklan di Google dan lihat calon pelanggan mana yang datang dari iklan tersebut.",
+        "scopes": [
+          {
+            "title": "Iklan Pencarian",
+            "description": "Tampil saat orang mencari layanan Anda."
+          },
+          {
+            "title": "Pelacakan Konversi",
+            "description": "Pesan WhatsApp dan formulir tercatat sebagai hasil iklan."
+          },
+          {
+            "title": "Pengaturan Anggaran",
+            "description": "Anggaran diarahkan ke iklan yang paling menghasilkan."
+          },
+          {
+            "title": "Laporan Berkala",
+            "description": "Hasil iklan beserta saran perbaikan."
+          }
+        ]
+      }
+    ]
+  },
+  "process": {
+    "eyebrow": "Proses Kerja",
+    "title": "Enam tahap yang bisa Anda pantau",
+    "description": "Setiap tahap punya hasil yang jelas, jadi Anda selalu tahu sampai di mana proyek berjalan.",
+    "cta": "Jadwalkan Konsultasi",
+    "result": "Hasil",
+    "steps": [
+      {
+        "title": "Discovery",
+        "description": "Kami memahami tujuan bisnis, target pelanggan, dan kebutuhan website Anda.",
+        "result": "Brief dan ruang lingkup"
+      },
+      {
+        "title": "Perancangan",
+        "description": "Struktur halaman dan desain visual disusun sesuai brand, lalu dibahas bersama.",
+        "result": "Desain untuk disetujui"
+      },
+      {
+        "title": "Pengembangan",
+        "description": "Desain diterjemahkan menjadi website yang cepat, responsif, dan siap SEO.",
+        "result": "Versi pengembangan"
+      },
+      {
+        "title": "Pengujian & Revisi",
+        "description": "Kami uji di berbagai perangkat dan menyempurnakan sesuai masukan.",
+        "result": "Website siap rilis"
+      },
+      {
+        "title": "Peluncuran",
+        "description": "Website dipublikasikan dan dipastikan berjalan baik.",
+        "result": "Website online"
+      },
+      {
+        "title": "Dukungan Lanjutan",
+        "description": "Kami tetap mendampingi untuk perbaikan dan pertanyaan.",
+        "result": "Pendampingan setelah rilis"
+      }
+    ]
+  },
+  "trust": {
+    "eyebrow": "Mengapa Kami",
+    "title": "Anda tahu apa yang Anda bayar",
+    "items": [
+      {
+        "title": "Harga di depan",
+        "description": "Paket dan biaya perpanjangan tertulis sebelum Anda menghubungi kami."
+      },
+      {
+        "title": "Bisa dicek langsung",
+        "description": "Website klien kami bisa dibuka dan dicoba kapan saja."
+      },
+      {
+        "title": "Terlibat di tiap tahap",
+        "description": "Desain Anda setujui dulu sebelum dikembangkan."
+      },
+      {
+        "title": "Tidak ditinggal",
+        "description": "Dukungan dan maintenance berlanjut setelah website rilis."
+      }
+    ],
+    "testimonials": "Kata klien kami"
+  },
+  "pricing": {
+    "eyebrow": "Harga Paket",
+    "title": "Pilih paket sesuai kebutuhan bisnis Anda",
+    "description": "Harga transparan tanpa biaya tersembunyi. Konsultasi gratis di semua paket.",
+    "popular": "Paling Populer",
+    "more": "Benefit lainnya",
+    "previous": "Semua fitur paket {name}",
+    "choose": "Pilih Paket",
+    "consult": "Konsultasi Dulu",
+    "from": ""
+  },
+  "faq": {
+    "eyebrow": "FAQ",
+    "title": "Pertanyaan yang sering diajukan",
+    "description": "Belum menemukan jawabannya? Tanyakan langsung kepada kami.",
+    "cta": "Hubungi via WhatsApp",
+    "items": [
+      {
+        "question": "Berapa lama proses pembuatan website?",
+        "answer": "Mulai dari 7 hari kerja untuk paket Growing hingga 25 hari kerja untuk Enterprise. Jadwal pastinya kami konfirmasi saat konsultasi."
+      },
+      {
+        "question": "Apakah domain sudah termasuk?",
+        "answer": "Ya, setiap paket sudah termasuk domain dan aktif selama 1 tahun. Tahun berikutnya dikenakan biaya perpanjangan sesuai paket."
+      },
+      {
+        "question": "Apakah saya bisa meminta revisi?",
+        "answer": "Bisa. Jumlah revisi mengikuti paket yang dipilih."
+      },
+      {
+        "question": "Apakah website saya dioptimasi untuk SEO?",
+        "answer": "Kami membangun struktur dan performa yang ramah SEO sebagai fondasi agar bisnis Anda lebih mudah ditemukan."
+      },
+      {
+        "question": "Bagaimana jika kebutuhan saya di luar paket?",
+        "answer": "Kami melayani proyek custom dengan penawaran sesuai kebutuhan."
+      }
+    ]
+  },
+  "brands": {
+    "title": "Usaha lain yang juga kami jalankan"
+  },
+  "blog": {
+    "eyebrow": "Blog",
+    "title": "Tips & insight seputar website",
+    "description": "Tulisan seputar website, SEO, dan strategi digital untuk bisnis Anda.",
+    "back": "Semua artikel",
+    "more": "Artikel lainnya",
+    "ctaTitle": "Butuh bantuan membuat website?",
+    "ctaDescription": "Konsultasikan kebutuhan bisnis Anda, gratis tanpa komitmen."
+  },
+  "footer": {
+    "headline": "Website yang membuat bisnis Anda dipercaya",
+    "company": "Perusahaan",
+    "services": "Layanan",
+    "follow": "Ikuti Kami",
+    "process": "Proses Kerja",
+    "rights": "Seluruh hak cipta dilindungi."
+  },
+  "notFound": {
+    "title": "Halaman tidak ditemukan",
+    "home": "Kembali ke beranda"
+  }
+}

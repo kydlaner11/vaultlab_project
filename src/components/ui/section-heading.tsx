@@ -1,57 +1,27 @@
-import * as React from "react";
 import { cn } from "@/lib/utils";
-
-type SectionHeadingProps = {
-  eyebrow?: string;
-  title: React.ReactNode;
-  description?: React.ReactNode;
-  align?: "left" | "center";
-  /** "dark" = dipakai di atas latar biru tua */
-  tone?: "light" | "dark";
-  id?: string;
-  className?: string;
-};
 
 export function SectionHeading({
   eyebrow,
   title,
   description,
-  align = "left",
-  tone = "light",
   id,
+  as: Tag = "h2",
   className,
-}: SectionHeadingProps) {
-  const centered = align === "center";
-  const dark = tone === "dark";
-
+}: {
+  eyebrow?: string;
+  title: string;
+  description?: string;
+  id?: string;
+  as?: "h1" | "h2";
+  className?: string;
+}) {
   return (
-    <div className={cn("max-w-2xl", centered && "mx-auto text-center", className)}>
-      {eyebrow && (
-        <p
-          className={cn(
-            "text-xs font-semibold uppercase tracking-wider",
-            dark ? "text-brand-light" : "text-brand",
-          )}
-        >
-          {eyebrow}
-        </p>
-      )}
-      <h2
-        id={id}
-        className={cn("type-h2 text-balance", eyebrow && "mt-3", dark ? "text-white" : "text-foreground")}
-      >
+    <div className={cn("max-w-2xl", className)}>
+      {eyebrow && <p className="text-xs font-semibold tracking-wider text-brand uppercase">{eyebrow}</p>}
+      <Tag id={id} className="type-h2 mt-3 text-balance text-foreground">
         {title}
-      </h2>
-      {description && (
-        <p
-          className={cn(
-            "mt-4 text-base leading-relaxed sm:text-lg",
-            dark ? "text-on-dark-soft" : "text-muted-foreground",
-          )}
-        >
-          {description}
-        </p>
-      )}
+      </Tag>
+      {description && <p className="mt-4 text-base leading-relaxed text-body sm:text-lg">{description}</p>}
     </div>
   );
 }

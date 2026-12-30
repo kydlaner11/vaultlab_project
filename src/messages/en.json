@@ -1,0 +1,309 @@
+{
+  "meta": {
+    "title": "Professional Website Design & Development | Vaultlab",
+    "description": "An Indonesia-based web studio building company websites, online stores, landing pages and custom web projects for businesses worldwide.",
+    "portfolioTitle": "Portfolio",
+    "portfolioDescription": "Case studies of websites Vaultlab built for clients, plus our design concepts.",
+    "pricingTitle": "Pricing",
+    "pricingDescription": "Transparent website packages from Vaultlab.",
+    "blogTitle": "Blog",
+    "blogDescription": "Practical notes on websites and SEO from Vaultlab."
+  },
+  "nav": {
+    "home": "Home",
+    "services": "Services",
+    "portfolio": "Work",
+    "pricing": "Pricing",
+    "blog": "Blog",
+    "cta": "Free Consultation",
+    "open": "Open menu",
+    "close": "Close menu",
+    "main": "Main navigation",
+    "language": "Choose language",
+    "skip": "Skip to content"
+  },
+  "wa": {
+    "general": "Hi Vaultlab, I'd like a free consultation about a website.",
+    "service": "Hi Vaultlab, I'm interested in {name}.",
+    "project": "Hi Vaultlab, I'd like a website like your {name} project.",
+    "plan": "Hi Vaultlab, I'm interested in the {name} package ({price}).",
+    "promo": "Hi Vaultlab, I'd like to claim the offer.\nName:\nBusiness:\nWhat I need:",
+    "float": "Chat on WhatsApp"
+  },
+  "promo": {
+    "headline": "Discount on website projects",
+    "cta": "Claim offer",
+    "ends": "{days} days left"
+  },
+  "hero": {
+    "titleStart": "Websites that",
+    "titleAccent": "level up",
+    "titleEnd": "your business",
+    "description": "Company websites, online stores, landing pages and custom builds, shaped around how your business actually works. The first consultation is free.",
+    "primary": "Free Consultation",
+    "secondary": "See Our Work",
+    "points": [
+      "Pricing shown upfront",
+      "Consultation & revisions included",
+      "Support after launch"
+    ],
+    "realWork": "Real client work",
+    "visit": "Open the live site",
+    "tech": "Technology we use"
+  },
+  "work": {
+    "eyebrow": "Our Work",
+    "title": "Client websites you can open yourself",
+    "description": "More than mock-ups. Visit the sites, try the features and judge the work for yourself.",
+    "all": "View All Work",
+    "read": "Read case study",
+    "visit": "Visit site",
+    "conceptsTitle": "Design concepts",
+    "conceptsDescription": "Our design explorations across industries. These show visual direction and are not client projects.",
+    "conceptBadge": "Concept",
+    "conceptNotice": "This is a Vaultlab design concept, not a client project. Its content is sample material.",
+    "pageTitle": "Work we've built.",
+    "screenshot": "Screenshot of the {name} website",
+    "back": "All work",
+    "client": "Client",
+    "category": "Category",
+    "services": "Scope",
+    "challenge": "The need",
+    "solution": "Our approach",
+    "delivered": "What we delivered",
+    "preview": "Page preview",
+    "ctaTitle": "Want something like this for your business?",
+    "ctaDescription": "Tell us about your project on WhatsApp. Free, with no commitment."
+  },
+  "services": {
+    "eyebrow": "Services",
+    "title": "Everything your business needs to show up and grow online",
+    "description": "Websites are our core service. Custom apps, SEO and Google Ads add to them when you're ready.",
+    "choose": "Choose a service",
+    "includes": "Includes",
+    "cta": "Ask about this service",
+    "items": [
+      {
+        "id": "website",
+        "title": "Website Development",
+        "summary": "Company websites, online stores, landing pages and custom builds.",
+        "headline": "A website that explains your value clearly and makes it easy for customers to reach you.",
+        "scopes": [
+          {
+            "title": "Company Website",
+            "description": "Your profile, services and work in a clear, convincing layout."
+          },
+          {
+            "title": "Online Store",
+            "description": "An easy-to-manage storefront with WhatsApp or checkout ordering."
+          },
+          {
+            "title": "Custom Website",
+            "description": "Features that off-the-shelf templates can't provide."
+          },
+          {
+            "title": "Landing Page",
+            "description": "One page, one goal, with a WhatsApp button and form."
+          }
+        ]
+      },
+      {
+        "id": "app",
+        "title": "Custom Applications",
+        "summary": "Internal systems, ERP, CRM and mobile apps.",
+        "headline": "Software that follows the way your team works, so daily tasks get faster and tidier.",
+        "scopes": [
+          {
+            "title": "Internal Systems",
+            "description": "Dashboards and workflows that replace manual notes."
+          },
+          {
+            "title": "ERP & Inventory",
+            "description": "Track stock, orders and operations in one place."
+          },
+          {
+            "title": "CRM",
+            "description": "Customer data and history so follow-ups aren't missed."
+          },
+          {
+            "title": "Mobile Apps",
+            "description": "Apps for field teams or your customers."
+          }
+        ]
+      },
+      {
+        "id": "seo",
+        "title": "SEO",
+        "summary": "Be found by customers on Google.",
+        "headline": "Help your business appear when people search for what you offer.",
+        "scopes": [
+          {
+            "title": "Keyword Research",
+            "description": "Find what your customers really search for."
+          },
+          {
+            "title": "Technical SEO",
+            "description": "Speed and structure that search engines can read."
+          },
+          {
+            "title": "Content & Articles",
+            "description": "Pages that answer customer questions."
+          },
+          {
+            "title": "Ranking Reports",
+            "description": "Progress explained in plain language."
+          }
+        ]
+      },
+      {
+        "id": "ads",
+        "title": "Google Ads",
+        "summary": "Search ads with measurable results.",
+        "headline": "Advertise on Google and see which leads came from your ads.",
+        "scopes": [
+          {
+            "title": "Search Ads",
+            "description": "Appear when people look for your service."
+          },
+          {
+            "title": "Conversion Tracking",
+            "description": "WhatsApp messages and forms counted as ad results."
+          },
+          {
+            "title": "Budget Management",
+            "description": "Spend goes to the ads that perform."
+          },
+          {
+            "title": "Regular Reports",
+            "description": "Results with suggestions for improvement."
+          }
+        ]
+      }
+    ]
+  },
+  "process": {
+    "eyebrow": "How We Work",
+    "title": "Six stages you can follow",
+    "description": "Every stage has a clear deliverable, so you always know where your project stands.",
+    "cta": "Book a Consultation",
+    "result": "Deliverable",
+    "steps": [
+      {
+        "title": "Discovery",
+        "description": "We learn your goals, audience and website needs.",
+        "result": "Brief and scope"
+      },
+      {
+        "title": "Design",
+        "description": "Page structure and visuals are designed around your brand and reviewed with you.",
+        "result": "Designs for approval"
+      },
+      {
+        "title": "Development",
+        "description": "Designs become a fast, responsive, SEO-ready website.",
+        "result": "Staging version"
+      },
+      {
+        "title": "Testing & Revisions",
+        "description": "We test across devices and refine from your feedback.",
+        "result": "Release candidate"
+      },
+      {
+        "title": "Launch",
+        "description": "We publish the site and make sure everything runs.",
+        "result": "Live website"
+      },
+      {
+        "title": "Ongoing Support",
+        "description": "We stay available for fixes and questions.",
+        "result": "Post-launch care"
+      }
+    ]
+  },
+  "trust": {
+    "eyebrow": "Why Vaultlab",
+    "title": "You know what you're paying for",
+    "items": [
+      {
+        "title": "Upfront pricing",
+        "description": "Packages and renewal fees are listed before you contact us."
+      },
+      {
+        "title": "Verifiable work",
+        "description": "Our client websites are online for you to try."
+      },
+      {
+        "title": "You approve each step",
+        "description": "Designs are signed off before development starts."
+      },
+      {
+        "title": "Support continues",
+        "description": "Maintenance and help carry on after launch."
+      }
+    ],
+    "testimonials": "What clients say"
+  },
+  "pricing": {
+    "eyebrow": "Pricing",
+    "title": "Pick the package that fits your business",
+    "description": "Transparent starting prices in USD. Free consultation with every package.",
+    "popular": "Most Popular",
+    "more": "More benefits",
+    "previous": "Everything in {name}",
+    "choose": "Choose Package",
+    "consult": "Talk to Us",
+    "from": "Starting from"
+  },
+  "faq": {
+    "eyebrow": "FAQ",
+    "title": "Frequently asked questions",
+    "description": "Can't find your answer? Ask us directly.",
+    "cta": "Message us on WhatsApp",
+    "items": [
+      {
+        "question": "How long does a website take?",
+        "answer": "From 7 working days for Growing up to 25 working days for Enterprise. We confirm the schedule during consultation."
+      },
+      {
+        "question": "Is the domain included?",
+        "answer": "Yes. Each package includes a domain and runs for one year. A renewal fee applies from the second year."
+      },
+      {
+        "question": "Can I request revisions?",
+        "answer": "Yes. The number of rounds depends on your package."
+      },
+      {
+        "question": "Do you work with clients outside Indonesia?",
+        "answer": "Yes. We work remotely and keep in touch over WhatsApp and email."
+      },
+      {
+        "question": "What if my needs don't fit a package?",
+        "answer": "We take on custom projects and quote them individually."
+      }
+    ]
+  },
+  "brands": {
+    "title": "Other businesses we also run"
+  },
+  "blog": {
+    "eyebrow": "Blog",
+    "title": "Notes on websites and growth",
+    "description": "Articles on websites, SEO and digital strategy for your business.",
+    "back": "All articles",
+    "more": "More articles",
+    "ctaTitle": "Need help with your website?",
+    "ctaDescription": "Tell us what you need. Free consultation, no commitment."
+  },
+  "footer": {
+    "headline": "A website that makes your business trusted",
+    "company": "Company",
+    "services": "Services",
+    "follow": "Follow Us",
+    "process": "How We Work",
+    "rights": "All rights reserved."
+  },
+  "notFound": {
+    "title": "Page not found",
+    "home": "Back to home"
+  }
+}
